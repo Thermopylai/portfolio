@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lauri Tikkanen | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Lauri Tikkanen</h1>
+    <p>Ohjelmistoalan opiskelija – Web-kehitys & JavaScript</p>
+</header>
+
+<main>
+
+<section class="about">
+    <h2>👋 Esittely</h2>
+    <p>
+        Olen ohjelmistoalan opiskelija, joka harjoittelee web-kehitystä käytännön projekteilla.
+        Tässä portfoliossa esittelen JavaScript-, HTML- ja CSS-projekteja, joissa painottuvat
+        DOM-manipulaatio, dynaaminen sisältö ja selkeä käyttöliittymärakenne.
+    </p>
+</section>
+
+<section class="projects">
+    <h2>🚀 Projektit</h2>
+
+    <div class="project-grid">
+
+        <!-- TODO LIST -->
+        <div class="card">
+            <img src="assets/todo.png" alt="Todo List">
+            <h3>Todo List</h3>
+            <p>
+                Tehtävälistasovellus, jossa harjoittelin DOM-manipulaatiota,
+                tapahtumankäsittelyä ja käyttöliittymän päivittymistä.
+            </p>
+            <p><strong>Teknologiat:</strong> HTML, CSS, JavaScript</p>
+            <div class="links">
+                <a href="https://thermopylai.github.io/todo-list/tehtavalista.html" target="_blank" rel="noopener noreferrer">Live</a>
+                <a href="https://github.com/Thermopylai/todo-list" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+
+        <!-- CALCULATOR -->
+        <div class="card">
+            <img src="assets/calculator.png" alt="Calculator">
+            <h3>JavaScript Calculator</h3>
+            <p>
+                Laskinsovellus, jossa harjoittelin tapahtumankäsittelyä,
+                laskentalogiikkaa ja käyttöliittymän rakentamista.
+            </p>
+            <p><strong>Teknologiat:</strong> HTML, CSS, JavaScript</p>
+            <div class="links">
+                <a href="https://thermopylai.github.io/javascript-calculator/" target="_blank" rel="noopener noreferrer">Live</a>
+                <a href="https://github.com/Thermopylai/javascript-calculator" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+
+        <!-- TUKKULIIKE -->
+        <div class="card">
+            <img src="assets/tukkuliike.png" alt="Tukkuliike">
+            <h3>JSON-tukkuliike</h3>
+            <p>
+                Tuoteselain, jossa data haetaan JSON:sta ja näytetään
+                taulukkona. Sisältää kate-% laskennan ja duplikaattien eston.
+            </p>
+            <p><strong>Teknologiat:</strong> HTML, JavaScript, Bootstrap</p>
+            <div class="links">
+                <a href="https://thermopylai.github.io/json-tukkuliike/json-tukkuliike.html" target="_blank" rel="noopener noreferrer">Live</a>
+                <a href="https://github.com/Thermopylai/json-tukkuliike" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</main>
+
+<footer>
+    <p>© <span id="year"></span> Lauri Tikkanen</p>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
